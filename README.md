@@ -1,7 +1,7 @@
 # Author
 
 -   **Name:** Jashvin Reddy Gundala
--   **Email:** [gundala2\@illinois.edu](mailto:gundala2@illinois.edu){.email}
+-   **Email:** [gundala2\@illinois.edu](mailto:gundala2@illinois.edu)
 
 # Purpose
 
