@@ -13,13 +13,13 @@ The purpose of the Batter App is to provide an interactive web application for e
 
 # Data
 
-The data that is being used for the Batter App is a R package called **baseballr**.\
-**baseballr** is mainly used for baseball analysis.\
-According to the website **baseballr**(under the reference page), this package helps present that data of batters which have been scraped from different websites.\
+The data that is being used for the Batter App is a R package called **baseballr**.
+**baseballr** is mainly used for baseball analysis.
+According to the website **baseballr**(under the reference page), this package helps present that data of batters which have been scraped from different websites.
 As there are tons of data about different players in the history of Baseball, this app focuses on the batters who have played in seasons 2008 to 2024.
 
-Under the **data** folder, there is a file called **baseball-data.R** which helps collect data about each batter and stores it under the **daily-batting.csv** file.\
-When it is called in **app.py**, the data is retrieved with a slight modification.\
+Under the **data** folder, there is a file called **baseball-data.R** which helps collect data about each batter and stores it under the **daily-batting.csv** file.
+When it is called in **app.py**, the data is retrieved with a slight modification.
 This app does not include players' data who have switched teams in the middle of the season and it only focuses on the following information:
 
 *   Season
