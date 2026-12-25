@@ -5,6 +5,12 @@
 
 ---
 
+# Project Link
+
+- [Batter App - Interactive Shiny Dashboard](https://01a2ab38-259e-3840-2107-28c4d47f4132.share.connect.posit.cloud/)
+
+---
+
 # Purpose
 
 The purpose of the Batter App is to provide an interactive web application for exploring, visualizing, and analyzing batters in the **baseballr** package. This app is meant to target users(fans and analysts) to understand a batter's performance over a range of seasons from 2008 to 2024, inclusive. The Shiny application downloads the batters' data from the **baseballr** package, stores it in a csv file, and provides access to batter's information(listed in the *Data* section below). Other than providing the information on a batter based on the team and the range of seasons that he played in, it also provides an analysis on the batter's performance by calculating the number of attempts to steal bases(**sb_attempts**), the percentage of stolen base attempts that were successful(**sb_perc**), and strike out rate(**so_rate**). In addition, the app helps visualize the batter's performance in the form of a line graph under the *Input/Visualization* tab or a table under the *Table* tab. In conclusion, the Batter App is a tool to help in the exploration, visualization, and analysis of the batters listed in the **baseballr** package from a range of seasons from 2008 to 2024, inclusive.
