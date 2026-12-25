@@ -34,7 +34,7 @@ This app does not include players' data who have switched teams in the middle of
 *   Hits(**H**)
 *   Home Runs(**HR**)
 *   Strikeouts(**SO**)
-*   Sacrifice Hit/Bunt(**SH**)
+*   Sacrifice Hit / Bunt(**SH**)
 *   Hit by pitch(**HBP**)
 *   Stolen Base(**SB**)
 *   Caught Stealing(**CS**)
